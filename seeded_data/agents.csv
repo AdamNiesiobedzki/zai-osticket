@@ -1,0 +1,6 @@
+username,password,staff_id,email,dept_id
+lt.agent01,LoadTest123!,2,lt.agent01@loadtest.example,1
+lt.agent02,LoadTest123!,3,lt.agent02@loadtest.example,2
+lt.agent03,LoadTest123!,4,lt.agent03@loadtest.example,3
+lt.agent04,LoadTest123!,5,lt.agent04@loadtest.example,1
+lt.agent05,LoadTest123!,6,lt.agent05@loadtest.example,2
