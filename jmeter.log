@@ -1,0 +1,43 @@
+2026-12-12 10:44:25,156 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-12 10:44:25,172 INFO o.a.j.JMeter: Loading user properties from: /home/adam/tools/apache-jmeter-5.6.3/bin/user.properties
+2026-12-12 10:44:25,173 INFO o.a.j.JMeter: Loading system properties from: /home/adam/tools/apache-jmeter-5.6.3/bin/system.properties
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: java.version=21.0.13.1
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: os.name=Linux
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: os.version=6.14.0-37-generic
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: java.awt.headless=null
+2026-12-12 10:44:25,178 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-12 10:44:25,179 INFO o.a.j.JMeter: Available Processors =16
+2026-12-12 10:44:25,188 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-12 10:44:25,188 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-12 10:44:25,188 INFO o.a.j.JMeter: JMeterHome=/home/adam/tools/apache-jmeter-5.6.3
+2026-12-12 10:44:25,188 INFO o.a.j.JMeter: user.dir  =/home/adam/Documents/projects/zai-osticket
+2026-12-12 10:44:25,188 INFO o.a.j.JMeter: PWD       =/home/adam/Documents/projects/zai-osticket
+2026-12-12 10:44:25,189 INFO o.a.j.JMeter: IP: 127.0.1.1 Name: adam-IdeaPad-5-14ALC05 FullName: adam-IdeaPad-5-14ALC05
+2026-12-12 10:44:25,200 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2026-12-12 10:44:25,388 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
+2026-12-12 10:44:27,180 INFO o.a.j.JMeterGuiLauncher: Loading file: /home/adam/Documents/projects/zai-osticket/jmeter/osticket-load.jmx
+2026-12-12 10:44:27,184 INFO o.a.j.s.FileServer: Default base='/home/adam/Documents/projects/zai-osticket'
+2026-12-12 10:44:27,185 INFO o.a.j.s.FileServer: Set new base='/home/adam/Documents/projects/zai-osticket/jmeter'
+2026-12-12 10:44:27,450 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-12 10:44:27,483 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-12 10:44:27,491 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-12 10:44:27,497 INFO o.a.j.s.SaveService: Loading file: /home/adam/Documents/projects/zai-osticket/jmeter/osticket-load.jmx
+2026-12-12 10:44:27,544 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-12-12 10:44:27,549 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-12-12 10:44:27,564 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 10:44:27,565 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 10:44:27,565 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 10:44:27,565 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 10:44:27,565 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-12 10:44:27,565 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-12 10:44:27,706 INFO o.a.j.s.FileServer: Set new base='/home/adam/Documents/projects/zai-osticket/jmeter'
+2026-12-12 10:44:28,485 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-12 10:44:28,485 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-12 10:44:28,485 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-12 10:44:28,485 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-12 10:46:28,489 INFO o.a.j.s.SampleEvent: List of sample_variables: []
